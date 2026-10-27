@@ -4,7 +4,7 @@ Configurados em **Configurações › Google Chat** e enviados por mensagem dire
 O envio depende de uma automação externa que a sua organização precisa ter configurado; sem ela,
 esta aba não tem efeito.
 
-![Configurações › Google Chat](https://github.com/GHMeyer0/azure-devops-tictask/raw/7c6ec04c0c7c9b89967ccb49eba71220a37dce8c/docs/img/config-chat.jpg)
+![Configurações › Google Chat](https://github.com/GHMeyer0/azure-devops-tictask/raw/797443a79095810fc1f90756fc58128f021f1f8c/docs/img/config-chat.jpg)
 
 ## O que chega
 

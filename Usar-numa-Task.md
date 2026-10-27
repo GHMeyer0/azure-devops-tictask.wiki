@@ -5,7 +5,7 @@
 Na aba **Details** da Task, o grupo **TicTask** mostra os botões do timer e um resumo das horas
 (**Est**imado · **Compl**eto · **Rest**ante), com uma barra de quanto da estimativa já foi consumido.
 
-![Grupo TicTask na Task](https://github.com/GHMeyer0/azure-devops-tictask/raw/7c6ec04c0c7c9b89967ccb49eba71220a37dce8c/docs/img/wi-task-timer.jpg)
+![Grupo TicTask na Task](https://github.com/GHMeyer0/azure-devops-tictask/raw/797443a79095810fc1f90756fc58128f021f1f8c/docs/img/wi-task-timer.jpg)
 
 | Botão | Quando usar | O que acontece |
 |---|---|---|
@@ -53,7 +53,7 @@ A seta **▾** ao lado do **Pausar** abre o diálogo com os motivos. O motivo e 
 "PR !1234 do João") vão para a discussão da task: `⏸ Pausada: Aguardando revisão. PR !1234 do João`.
 Também aparecem em **Paradas**, ao lado da task.
 
-![Diálogo Pausar com motivo](https://github.com/GHMeyer0/azure-devops-tictask/raw/7c6ec04c0c7c9b89967ccb49eba71220a37dce8c/docs/img/dialogo-pausar-motivo.png)
+![Diálogo Pausar com motivo](https://github.com/GHMeyer0/azure-devops-tictask/raw/797443a79095810fc1f90756fc58128f021f1f8c/docs/img/dialogo-pausar-motivo.png)
 
 | Motivo | Quando usar | Também comenta na US |
 |---|---|---|
@@ -111,7 +111,7 @@ mudar). Em **Próximo passo**, opcional, diga o que vem depois:
 O próximo passo vai para a discussão da task e da US: `✓ #11221 Desenvolvimento concluída (Ana):
 Enviado para revisão. PR !1234`. Sem próximo passo, a task é concluída sem comentário.
 
-![Diálogo Concluir](https://github.com/GHMeyer0/azure-devops-tictask/raw/7c6ec04c0c7c9b89967ccb49eba71220a37dce8c/docs/img/dialogo-concluir.png)
+![Diálogo Concluir](https://github.com/GHMeyer0/azure-devops-tictask/raw/797443a79095810fc1f90756fc58128f021f1f8c/docs/img/dialogo-concluir.png)
 
 Cancelar o diálogo não perde nada: o timer continua rodando.
 
@@ -119,7 +119,7 @@ Cancelar o diálogo não perde nada: o timer continua rodando.
 
 Use **+ Apontar** para registrar algo que você já fez sem o timer.
 
-![Diálogo Apontar horas](https://github.com/GHMeyer0/azure-devops-tictask/raw/7c6ec04c0c7c9b89967ccb49eba71220a37dce8c/docs/img/dialogo-apontar.png)
+![Diálogo Apontar horas](https://github.com/GHMeyer0/azure-devops-tictask/raw/797443a79095810fc1f90756fc58128f021f1f8c/docs/img/dialogo-apontar.png)
 
 | Campo | Como funciona |
 |---|---|

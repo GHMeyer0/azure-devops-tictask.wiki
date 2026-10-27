@@ -4,7 +4,7 @@ As configurações são por projeto, em **Boards › TicTask › Configurações
 aba. As alterações só valem depois de **Salvar**, no rodapé, que também tem **Descartar** e
 **Restaurar padrão**.
 
-![Configurações › Atividades](https://github.com/GHMeyer0/azure-devops-tictask/raw/7c6ec04c0c7c9b89967ccb49eba71220a37dce8c/docs/img/config-atividades.jpg)
+![Configurações › Atividades](https://github.com/GHMeyer0/azure-devops-tictask/raw/797443a79095810fc1f90756fc58128f021f1f8c/docs/img/config-atividades.jpg)
 
 ## Gestores
 
@@ -33,7 +33,7 @@ retrabalho de revisão aparecer à parte.
 
 ## Estados e motivos
 
-![Configurações › Estados e motivos](https://github.com/GHMeyer0/azure-devops-tictask/raw/7c6ec04c0c7c9b89967ccb49eba71220a37dce8c/docs/img/config-motivos.png)
+![Configurações › Estados e motivos](https://github.com/GHMeyer0/azure-devops-tictask/raw/797443a79095810fc1f90756fc58128f021f1f8c/docs/img/config-motivos.png)
 
 - **Estados**: o estado ativo (Active) e de quais estados a task vai para ele ao iniciar; os de pausa
   (vale o primeiro que o tipo de task tiver, ex.: Stopped); o de conclusão e os considerados fechados
