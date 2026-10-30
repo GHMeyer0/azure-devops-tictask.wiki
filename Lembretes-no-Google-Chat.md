@@ -4,7 +4,7 @@ Configurados em **Configurações › Google Chat** e enviados por mensagem dire
 O envio depende de uma automação externa que a sua organização precisa ter configurado; sem ela,
 esta aba não tem efeito.
 
-![Configurações › Google Chat](https://github.com/GHMeyer0/azure-devops-tictask/raw/797443a79095810fc1f90756fc58128f021f1f8c/docs/img/config-chat.jpg)
+![Configurações › Google Chat](https://github.com/GHMeyer0/azure-devops-tictask/raw/95fdf8d88119111633b59136c82b3b97f1f14b08/docs/img/config-chat.jpg)
 
 ## O que chega
 
@@ -21,7 +21,7 @@ esta aba não tem efeito.
 
 **Resumo da manhã**: às 7h30 dos dias úteis vem:
 
-- **"O que fiz ontem"**, com os apontamentos do dia útil anterior em árvore (item pai › tasks) para
+- **"O que fiz ontem"**, com os apontamentos do dia útil anterior em árvore (WI pai › tasks) para
   ajudar na daily;
 - **"Tasks paradas há 5+ dias úteis"** (configurável), com o motivo da última pausa, quando houver.
 
