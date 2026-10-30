@@ -4,7 +4,7 @@ As configurações são por projeto, em **Boards › TicTask › Configurações
 aba. As alterações só valem depois de **Salvar**, no rodapé, que também tem **Descartar** e
 **Restaurar padrão**.
 
-![Configurações › Atividades](https://github.com/GHMeyer0/azure-devops-tictask/raw/95fdf8d88119111633b59136c82b3b97f1f14b08/docs/img/config-atividades.jpg)
+![Configurações › Atividades](https://github.com/GHMeyer0/azure-devops-tictask/raw/d29d496582598dd1f994825504dbf7927f498008/docs/img/config-atividades.jpg)
 
 ## Gestores
 
@@ -33,7 +33,7 @@ retrabalho de revisão aparecer à parte.
 
 ## Estados e motivos
 
-![Configurações › Estados e motivos](https://github.com/GHMeyer0/azure-devops-tictask/raw/95fdf8d88119111633b59136c82b3b97f1f14b08/docs/img/config-motivos.png)
+![Configurações › Estados e motivos](https://github.com/GHMeyer0/azure-devops-tictask/raw/d29d496582598dd1f994825504dbf7927f498008/docs/img/config-motivos.png)
 
 - **Estados**: o estado ativo (Active) e de quais estados a task vai para ele ao iniciar; os de pausa
   (vale o primeiro que o tipo de task tiver, ex.: Stopped); o de conclusão e os considerados fechados
@@ -59,5 +59,6 @@ Exportar e importar todos os apontamentos e configurações do projeto (JSON) e 
 **Conferir o Completed das tasks** lista as tasks com apontamentos em que o *Completed Work* ficou
 diferente da soma deles (por exemplo, editado à mão no formulário), com o Completed atual e a soma.
 Marque as que quer corrigir e clique em **Ajustar**: o Completed passa a ser a soma e o Remaining não
-muda. Tasks sem apontamento não entram. A conferência lê todos os meses, como a exportação, e pode
-levar alguns segundos.
+muda. Não entram tasks sem apontamento, outros tipos de work item (apontamentos importados do Time
+Log em Epics ou Issues, que não têm Completed) nem diferenças de menos de 1 minuto, que são
+arredondamento. A conferência lê todos os meses, como a exportação, e pode levar alguns segundos.
