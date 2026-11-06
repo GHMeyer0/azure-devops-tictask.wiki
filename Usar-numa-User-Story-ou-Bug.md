@@ -3,7 +3,7 @@
 Na US, Technical Story ou Bug, o grupo **TicTask** soma as horas das tasks filhas e oferece
 **▶ Iniciar**, **+ Apontar** e **Tasks padrão**.
 
-![Grupo TicTask num Bug, com o timer de outra task em andamento](https://github.com/GHMeyer0/azure-devops-tictask/raw/31f0100d7f9bb32b66e9cdcb997f3c55ca890161/docs/img/wi-us-grupo.png)
+![Grupo TicTask num Bug, com o timer de outra task em andamento](https://github.com/GHMeyer0/azure-devops-tictask/raw/bac0c5398bef2db874301d91aea24b1c9a4ef900/docs/img/wi-us-grupo.png)
 
 Se o seu timer estiver rodando em outra task, ele aparece logo abaixo dos botões, com pausar e concluir.
 
@@ -11,7 +11,7 @@ Se o seu timer estiver rodando em outra task, ele aparece logo abaixo dos botõe
 
 **▶ Iniciar** e **+ Apontar** na US/Bug abrem este diálogo:
 
-![Diálogo O que você vai fazer?](https://github.com/GHMeyer0/azure-devops-tictask/raw/31f0100d7f9bb32b66e9cdcb997f3c55ca890161/docs/img/dialogo-iniciar.png)
+![Diálogo O que você vai fazer?](https://github.com/GHMeyer0/azure-devops-tictask/raw/bac0c5398bef2db874301d91aea24b1c9a4ef900/docs/img/dialogo-iniciar.png)
 
 - **Minhas tasks**: as suas tasks abertas na US. Escolha uma e confirme a atividade.
 - **Outras tasks**: as tasks de outras pessoas (expanda para ver).
@@ -29,7 +29,7 @@ Depois de confirmar, o timer começa (ou o apontamento abre) na task escolhida o
 *Configurações › Atividades*, por exemplo Desenvolvimento e Testes), com estimativa e título
 sugeridos. Só aparecem as que ainda faltam na US.
 
-![Diálogo Tasks padrão](https://github.com/GHMeyer0/azure-devops-tictask/raw/31f0100d7f9bb32b66e9cdcb997f3c55ca890161/docs/img/dialogo-tasks-padrao.png)
+![Diálogo Tasks padrão](https://github.com/GHMeyer0/azure-devops-tictask/raw/bac0c5398bef2db874301d91aea24b1c9a4ef900/docs/img/dialogo-tasks-padrao.png)
 
 ## Fluxo de revisão de PR
 
