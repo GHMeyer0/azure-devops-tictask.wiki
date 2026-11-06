@@ -9,7 +9,7 @@ A aba **Apontamentos** do work item mostra o histórico completo:
 - **Na US/Bug**: as tasks filhas com estimado, completo e restante, alertas de inconsistência (ex.: task
   fechada com Remaining, task ativa sem apontamento) e a linha do tempo de todos os apontamentos.
 
-![Aba Apontamentos](https://github.com/GHMeyer0/azure-devops-tictask/raw/979b03063cfe84a5b02ff661540c5e7de1964bd5/docs/img/wi-aba-apontamentos.jpg)
+![Aba Apontamentos](https://github.com/GHMeyer0/azure-devops-tictask/raw/d070f16c774ba27e0189c4bf8387607022d43840/docs/img/wi-aba-apontamentos.jpg)
 
 ## Painel no backlog
 
@@ -20,7 +20,7 @@ escolha **TicTask**. Ele mostra:
 - **Selecionado no backlog**: o item clicado na lista, com **Iniciar** e **Apontar**;
 - **Minhas tasks abertas**: as suas 10 tasks abertas mais recentes, com **Iniciar**.
 
-![Painel TicTask no backlog](https://github.com/GHMeyer0/azure-devops-tictask/raw/979b03063cfe84a5b02ff661540c5e7de1964bd5/docs/img/backlog-painel.png)
+![Painel TicTask no backlog](https://github.com/GHMeyer0/azure-devops-tictask/raw/d070f16c774ba27e0189c4bf8387607022d43840/docs/img/backlog-painel.png)
 
 ## Hub TicTask
 
@@ -37,7 +37,7 @@ segue as configurações do projeto dele (limite de dias para editar, estados, a
 
 O painel do seu dia.
 
-![Meu tempo](https://github.com/GHMeyer0/azure-devops-tictask/raw/979b03063cfe84a5b02ff661540c5e7de1964bd5/docs/img/hub-meu-tempo.png)
+![Meu tempo](https://github.com/GHMeyer0/azure-devops-tictask/raw/d070f16c774ba27e0189c4bf8387607022d43840/docs/img/hub-meu-tempo.png)
 
 - **Timer**: o que está rodando agora, com pausar e concluir (mesmo que a task seja de outro projeto).
 - **Horas**: total de hoje e da semana, e o botão **Apontar horas** (escolha a task na lista, agrupada
@@ -57,7 +57,7 @@ outro sistema de horas. **WI pai** é o
 work item acima da task (User Story, Bug, Rotina…: os tipos de *Configurações › Geral › Tipos de WI
 pai*). Até a versão 0.8 havia também a aba Timesheet, que virou o Resumo.
 
-![Resumo](https://github.com/GHMeyer0/azure-devops-tictask/raw/979b03063cfe84a5b02ff661540c5e7de1964bd5/docs/img/hub-resumo.png)
+![Resumo](https://github.com/GHMeyer0/azure-devops-tictask/raw/d070f16c774ba27e0189c4bf8387607022d43840/docs/img/hub-resumo.png)
 
 - **Período**: esta semana, semana passada, este mês ou mês passado; **◀ ▶** anda um mês (ou uma
   semana) e **De / até** escolhe qualquer intervalo.
@@ -91,7 +91,7 @@ Seus apontamentos na semana ou no dia, de todos os projetos, como uma agenda. Ca
 pai, a task, o horário e a atividade. Um bloco de outro projeto mostra também o nome do projeto (e,
 quando a semana mistura projetos, todos os blocos mostram).
 
-![Calendário](https://github.com/GHMeyer0/azure-devops-tictask/raw/979b03063cfe84a5b02ff661540c5e7de1964bd5/docs/img/hub-calendario.jpg)
+![Calendário](https://github.com/GHMeyer0/azure-devops-tictask/raw/d070f16c774ba27e0189c4bf8387607022d43840/docs/img/hub-calendario.jpg)
 
 - **Arraste num horário vazio** para apontar naquele intervalo (numa task do projeto aberto; para outro
   projeto, abra o TicTask nele ou use **Duplicar** num bloco de lá).
@@ -108,4 +108,4 @@ Quem está com timer rodando, em qual task (e item pai) e desde quando, e quem p
 estado e o motivo). Atualiza a cada 30 segundos; timer aberto há mais de 10h (configurável) aparece em
 vermelho (provável esquecimento).
 
-![Time agora](https://github.com/GHMeyer0/azure-devops-tictask/raw/979b03063cfe84a5b02ff661540c5e7de1964bd5/docs/img/hub-time-agora.png)
+![Time agora](https://github.com/GHMeyer0/azure-devops-tictask/raw/d070f16c774ba27e0189c4bf8387607022d43840/docs/img/hub-time-agora.png)
