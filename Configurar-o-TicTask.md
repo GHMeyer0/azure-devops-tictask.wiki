@@ -4,7 +4,7 @@ As configurações são por projeto, em **Boards › TicTask › Configurações
 aba. As alterações só valem depois de **Salvar**, no rodapé, que também tem **Descartar** e
 **Restaurar padrão**.
 
-![Configurações › Atividades](https://github.com/GHMeyer0/azure-devops-tictask/raw/d070f16c774ba27e0189c4bf8387607022d43840/docs/img/config-atividades.jpg)
+![Configurações › Atividades](https://github.com/GHMeyer0/azure-devops-tictask/raw/4b4f86a7aa902f0ac63da37616aa7f3ee41af058/docs/img/config-atividades.jpg)
 
 ## Gestores
 
@@ -16,7 +16,12 @@ Configurações.
 
 - **Tipos de WI pai**: os tipos de work item em que o grupo funciona como US (por padrão User Story,
   Technical Story e Bug; inclua **Rotina** se usar [rotinas internas](Rotinas-internas)).
-- **Tipo de task**: o tipo onde as horas são apontadas (por padrão Task).
+- **Tipo de task**: o tipo onde as horas são apontadas (por padrão Task) e o das tasks que o TicTask
+  cria.
+- **Também apontar direto em**: outros tipos que recebem horas como uma task, sem task embaixo. Use com
+  **Bug** quando o time trata bug como task (Bug filho da User Story): veja
+  [Bug tratado como task](Preparar-o-processo#bug-tratado-como-task). Um tipo marcado aqui sai de
+  *Tipos de WI pai*.
 - **Gestores adicionais**: e-mails que também são gestores.
 - **Registrar na discussão**: cada apontamento vira um comentário na task.
 - **Gravar o Original Estimate** (padrão ligado): a estimativa pedida numa task sem estimativa, e a das
@@ -37,7 +42,7 @@ retrabalho de revisão aparecer à parte.
 
 ## Estados e motivos
 
-![Configurações › Estados e motivos](https://github.com/GHMeyer0/azure-devops-tictask/raw/d070f16c774ba27e0189c4bf8387607022d43840/docs/img/config-motivos.png)
+![Configurações › Estados e motivos](https://github.com/GHMeyer0/azure-devops-tictask/raw/4b4f86a7aa902f0ac63da37616aa7f3ee41af058/docs/img/config-motivos.png)
 
 - **Estados**: o estado ativo (Active) e de quais estados a task vai para ele ao iniciar; os de pausa
   (vale o primeiro que o tipo de task tiver, ex.: Stopped); o de conclusão e os considerados fechados
